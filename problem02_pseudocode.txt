@@ -1,0 +1,6 @@
+Start 
+INPUT base
+INPUT Height 
+Area = (Base * Heigth) / 2
+OUTPUT Area 
+End 

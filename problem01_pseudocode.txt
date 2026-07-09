@@ -1,0 +1,7 @@
+start
+INPUT WeeklyBudget
+INPUT TotalExpenses
+RemainingBalance =
+WeeklyBudget - TotalExpenses
+OUTPUT RemainingBalance 
+end
